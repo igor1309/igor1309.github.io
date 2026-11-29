@@ -2,7 +2,7 @@
 """PR checks for blog posts.
 
 Usage: check_posts.py <command> <changed post .md files...>
-Commands: source (guardrail, front matter, images), rendered (Output/ HTML),
+Commands: source (guardrail, front matter, images, at least one image per post), rendered (Output/ HTML),
 links (external links reachable). Prints every failure, exits 1 on any.
 """
 import html as htmllib
@@ -78,6 +78,8 @@ def check_source(posts):
             for rx, why in FORBIDDEN:
                 if rx.search(line):
                     errors.append(f"{post}:{n}: {why}: {line.strip()[:120]}")
+        if not re.search(r"<img\b|!\[[^\]]*\]\(", body, re.I):
+            errors.append(f"{post}: no screenshot or image; every post shows what it is about (<img ... /> or ![alt](src))")
         for n, line in enumerate(body.splitlines(), 1):
             if re.match(r"\s*<img\b", line) and not line.rstrip().endswith("/>"):
                 errors.append(f"{post}: unclosed <img> (use <img ... />)")
