@@ -31,7 +31,31 @@ Two limits keep it playable. Every region stays a broad target a small finger ca
 
 Spinosaurus went first: wading a river with a fish leaping at its jaws, its sail, flank and tail banded. T-Rex followed, striding below a smoking volcano with its back and tail stripes, belly, hip and jaw muscle as regions.
 
+<div>
+<img src="/images/rexlab/coloring-explorer-spinosaurus.webp" width="100%" title="Spinosaurus, Explorer scene" />
+</div>
+
+<div>
+<img src="/images/rexlab/coloring-explorer-trex.webp" width="100%" title="T-Rex, Explorer scene" />
+</div>
+
 Hand-placed shapes only went so far. So the next step was tracing: a generated coloring page with a real illustrator's line, turned by a script into regions under one ink layer. T-Rex was redone that way, then Mosasaurus over a seabed with an ammonite, kelp and light rays; Brachiosaurus with four neck bands by a lake; Parasaurolophus by a swamp river, its crest a region of its own; and Pteranodon gliding over a sea cliff with three panels on each wing. Some pages needed a few closing lines by hand, or a line erased, so that a head or a crest traced as one broad region instead of a sliver.
+
+<div>
+<img src="/images/rexlab/coloring-explorer-mosasaurus.webp" width="100%" title="Mosasaurus, Explorer scene" />
+</div>
+
+<div>
+<img src="/images/rexlab/coloring-explorer-brachiosaurus.webp" width="100%" title="Brachiosaurus, Explorer scene" />
+</div>
+
+<div>
+<img src="/images/rexlab/coloring-explorer-parasaurolophus.webp" width="100%" title="Parasaurolophus, Explorer scene" />
+</div>
+
+<div>
+<img src="/images/rexlab/coloring-explorer-pteranodon.webp" width="100%" title="Pteranodon, Explorer scene" />
+</div>
 
 After the Pteranodon, no Explorer scene was left below the standard, and the waiting list was removed from the test. A child's saved work is never lost on the way: every older picture stays registered, and a saved work reopens on the picture it was made on.
 
