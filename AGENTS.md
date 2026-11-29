@@ -22,6 +22,7 @@ The build leaves out any post whose `date` is still in the future, and the `Sche
 - Public sources only. Link only to public pages: the project's public repo, its site, public docs. Never link to or name private repositories, internal trackers, issue ids, internal tools, or local paths. The `Post checks` guardrail catches some of these, not all.
 - About 400–700 words.
 - Follow the format of the existing posts: front matter with `date` (`YYYY-MM-DD HH:MM`), `description` and `tags`; an H1 title; a short opening; `##` sections; a closing line with the public links.
+- Every post shows at least one screenshot or image of what it is about; `Post checks` fails a post with none.
 - New images are WebP, under 200 KB, in `Resources/images/<project>/`.
 
 ## Images in a post
@@ -54,7 +55,7 @@ The theme script points the dark source at the header toggle's choice, so the sc
 `Post checks` runs on every pull request into `author` and must pass before merge. For each changed post it:
 
 1. builds the site and runs the tests;
-2. fails on banned content (private repo names, issue ids, internal tool names, local paths), missing front matter, and new images that are not WebP or are 200 KB or more;
+2. fails on banned content (private repo names, issue ids, internal tool names, local paths), missing front matter, posts with no image, and new images that are not WebP or are 200 KB or more;
 3. fails on raw Markdown or HTML in the rendered article text outside `pre`/`code`, and on broken local links or images;
 4. fails on any external link that does not return 2xx/3xx without logging in;
 5. takes desktop (1440 px) and iPhone 15 screenshots (Puppeteer `KnownDevices`), uploads them as the `post-screenshots` artifact, and fails if the page scrolls sideways on the phone.
